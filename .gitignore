@@ -34,3 +34,5 @@ coverage.xml
 
 # Django stuff:
 *.log
+config.bat
+node_modules
